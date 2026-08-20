@@ -1,4 +1,8 @@
 streamlit
-langchain_community
+langchain-community
 langchain-ollama
 langchain-core
+matplotlib
+faiss-cpu
+sentence-transformers
+langchain-huggingface
